@@ -42,3 +42,6 @@ redirect_urls = [
 url = "https://pagecraft.electrosale.shop/app/proxy"
 subpath = "product-page"
 prefix = "apps"
+
+[network_access]
+allowed_sources = []

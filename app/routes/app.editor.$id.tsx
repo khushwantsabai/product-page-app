@@ -259,7 +259,7 @@ export const TEMPLATE_MOCKS: Record<string, any> = {
       { id: '3', title: 'Fast Shipping', desc: 'Ships within 24 hours', icon: '🚀' }
     ],
     galleryMedia: [
-      { type: 'video', url: 'https://www.w3schools.com/html/mov_bbb.mp4' },
+      { type: 'image', url: 'https://cdn.shopify.com/s/files/1/0533/2089/files/placeholder-images-product-4_large.png' },
       { type: 'image', url: 'https://cdn.shopify.com/s/files/1/0533/2089/files/placeholder-images-product-3_large.png' },
       { type: 'image', url: 'https://cdn.shopify.com/s/files/1/0533/2089/files/placeholder-images-product-6_large.png' }
     ],
